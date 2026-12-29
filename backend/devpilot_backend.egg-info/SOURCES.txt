@@ -9,9 +9,12 @@ app/db/__init__.py
 app/db/base.py
 app/db/session.py
 app/modules/__init__.py
+app/modules/users/__init__.py
+app/modules/users/schema.py
 devpilot_backend.egg-info/PKG-INFO
 devpilot_backend.egg-info/SOURCES.txt
 devpilot_backend.egg-info/dependency_links.txt
 devpilot_backend.egg-info/requires.txt
 devpilot_backend.egg-info/top_level.txt
 tests/test_health.py
+tests/test_user_schema.py
